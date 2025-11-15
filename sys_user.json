@@ -1,0 +1,17 @@
+{
+    "id": 1,
+    "username": "jake_stephens",
+    "email": "jakestephens@example.com",
+    "password": "jake_s_password",
+    "surname": "Stephens",
+    "name": "Jake",
+    "is_active": true,
+    "address": {
+        "city": "GreenTown",
+        "street": "Green Street"
+    },
+    "contacts": [
+        "+12345678",
+        "jakestephens@example.com"
+    ]
+}
